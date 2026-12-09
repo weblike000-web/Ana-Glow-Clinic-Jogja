@@ -605,6 +605,81 @@
       line-height: 1.5;
     }
 
+    /* Catalog Cards */
+    .catalog-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    @media (min-width: 768px) {
+      .catalog-card {
+        padding: 22px 24px;
+        gap: 16px;
+      }
+    }
+
+    .catalog-card.is-hidden {
+      display: none;
+    }
+
+    .catalog-body {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .catalog-kicker {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .catalog-card h3 {
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      font-weight: 600;
+    }
+
+    .catalog-card p {
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    @media (min-width: 768px) {
+      .catalog-card p {
+        font-size: 0.92rem;
+      }
+    }
+
+    .catalog-foot {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .catalog-price-note {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .btn-catalog {
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+    }
+
     /* Gallery Filter & 2x2 Grid */
     .filter-bar {
       display: flex;
@@ -1110,13 +1185,13 @@
 
       <nav class="nav-desktop" aria-label="Navigasi utama">
         <a href="#tentang">Ringkasan</a>
-        <a href="#layanan">Layanan</a>
+        <a href="#katalog">Katalog</a>
         <a href="#galeri">Galeri</a>
         <a href="#lokasi">Lokasi</a>
       </nav>
 
       <div class="header-actions">
-        <a href="#lokasi" class="btn btn-primary btn-header">Reservasi</a>
+        <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20tanya%20jadwal%20dan%20booking%20perawatan." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-header">Booking WA</a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -1130,10 +1205,10 @@
     <div class="mobile-drawer" id="mobileDrawer">
       <nav aria-label="Navigasi seluler">
         <a href="#tentang">Ringkasan Klinik</a>
-        <a href="#layanan">Layanan &amp; Alur</a>
+        <a href="#katalog">Katalog Layanan &amp; Produk</a>
         <a href="#galeri">Galeri Ruang</a>
         <a href="#faq">Tanya Jawab</a>
-        <a href="#lokasi">Lokasi &amp; Reservasi</a>
+        <a href="#lokasi">Lokasi &amp; Booking WA</a>
       </nav>
     </div>
   </header>
@@ -1155,8 +1230,8 @@
             Ana Glow Clinic Jogja hadir di Jl. Cenderawasih No.32B, Demangan dengan layanan konsultasi serta perawatan kulit dalam ruang bersih, ber-AC, ramah anak, dan mendukung pembayaran QRIS.
           </p>
           <div class="hero-cta-row">
-            <a href="#formulir-reservasi" class="btn btn-primary">Reservasi &amp; Tanya Jadwal</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Ana+Glow+Clinic+Jogja+Jl.+Cenderawasih+No.32B+Demangan+Sleman" target="_blank" rel="noopener noreferrer" class="btn btn-hero-secondary">Buka Rute Maps</a>
+            <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20konsultasi%20dan%20booking%20jadwal%20perawatan." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Booking via WhatsApp</a>
+            <a href="#katalog" class="btn btn-hero-secondary">Lihat Katalog</a>
           </div>
           <p class="hero-note">Terverifikasi di Google Maps: Rating <span class="tabular">5,0</span> (<span class="tabular">144</span> ulasan) &middot; Tutup pukul <span class="tabular">19.00</span> WIB</p>
         </div>
@@ -1263,45 +1338,103 @@
       </div>
     </section>
 
-    <!-- 4 Pilar Layanan & Pengalaman Klinik (Grid 2x2) -->
-    <section id="layanan">
+    <!-- Katalog Layanan & Produk (Grid 2x2 + Filter + Direct WhatsApp Booking) -->
+    <section id="katalog">
       <div class="container">
         <div class="section-head">
-          <p class="section-kicker">Fokus Layanan &amp; Kenyamanan</p>
-          <h2>Pengalaman Perawatan Kulit yang Terstruktur</h2>
-          <p>Berdasarkan informasi visual resmi klinik, Ana Glow Clinic Jogja mengedepankan pendekatan personal sesuai slogan <em>Personal Touch Aesthetic</em>.</p>
+          <p class="section-kicker">Katalog Layanan &amp; Produk</p>
+          <h2>Pilih Kebutuhan Perawatan &amp; Booking Langsung via WhatsApp</h2>
+          <p>Setiap item di bawah terhubung langsung ke WhatsApp admin klinik (0823-3556-6770) dengan format pesan otomatis sesuai layanan atau produk yang Anda pilih.</p>
         </div>
 
-        <div class="grid-2x2">
-          <article class="card">
-            <span class="card-index">01</span>
-            <h3>Konsultasi Kebutuhan Kulit</h3>
-            <p>Diskusikan kondisi kulit dan tujuan perawatan bersama tim klinik sebelum tindakan dimulai agar pilihan perawatan tepat sasaran.</p>
+        <div class="filter-bar" role="tablist" aria-label="Filter kategori katalog">
+          <button type="button" class="filter-btn catalog-filter-btn is-active" data-catalog-filter="semua" role="tab" aria-selected="true">Semua (6)</button>
+          <button type="button" class="filter-btn catalog-filter-btn" data-catalog-filter="layanan" role="tab" aria-selected="false">Layanan &amp; Alat (4)</button>
+          <button type="button" class="filter-btn catalog-filter-btn" data-catalog-filter="produk" role="tab" aria-selected="false">Produk &amp; Konsultasi (2)</button>
+        </div>
+
+        <div class="grid-2x2" id="catalogGrid">
+          <article class="catalog-card" data-catalog-category="layanan">
+            <div class="catalog-body">
+              <p class="catalog-kicker">Layanan Perawatan</p>
+              <h3>Perawatan Wajah &amp; Facial</h3>
+              <p>Sesi perawatan wajah di ruang tindakan dua bed lengkap dengan lampu pembesar facial dan perlengkapan perawatan kulit.</p>
+            </div>
+            <div class="catalog-foot">
+              <span class="catalog-price-note">Tarif: Tanya biaya via WA</span>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20booking%20Perawatan%20Wajah%20%26%20Facial%20serta%20tanya%20daftar%20harganya." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-catalog">Booking via WA</a>
+            </div>
           </article>
 
-          <article class="card">
-            <span class="card-index">02</span>
-            <h3>Perawatan Wajah &amp; Alat Estetika</h3>
-            <p>Ruang tindakan dilengkapi bed perawatan, lampu facial, dan perangkat estetika untuk mendukung sesi perawatan kulit serta program skin booster.</p>
+          <article class="catalog-card" data-catalog-category="layanan">
+            <div class="catalog-body">
+              <p class="catalog-kicker">Layanan Estetika</p>
+              <h3>Program Cellbooster Glow</h3>
+              <p>Layanan perawatan kulit yang ditampilkan pada informasi banner resmi di area ruang tunggu Ana Glow Clinic Jogja.</p>
+            </div>
+            <div class="catalog-foot">
+              <span class="catalog-price-note">Tarif: Tanya biaya via WA</span>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20tanya%20detail%20dan%20booking%20Program%20Cellbooster%20Glow." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-catalog">Booking via WA</a>
+            </div>
           </article>
 
-          <article class="card">
-            <span class="card-index">03</span>
-            <h3>Area Tunggu Ramah Keluarga</h3>
-            <p>Ruang tunggu ber-AC dengan sofa empuk, TV, dan sudut mainan anak agar kunjungan perawatan terasa santai bagi ibu maupun keluarga.</p>
+          <article class="catalog-card" data-catalog-category="layanan">
+            <div class="catalog-body">
+              <p class="catalog-kicker">Layanan Perangkat</p>
+              <h3>Perawatan Mesin Estetika</h3>
+              <p>Tindakan perawatan menggunakan perangkat estetika klinik di ruang perawatan untuk kebutuhan kulit spesifik.</p>
+            </div>
+            <div class="catalog-foot">
+              <span class="catalog-price-note">Tarif: Tanya biaya via WA</span>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20tanya%20pilihan%20treatment%20alat%20estetika%20dan%20booking%20jadwal." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-catalog">Booking via WA</a>
+            </div>
           </article>
 
-          <article class="card">
-            <span class="card-index">04</span>
-            <h3>Layanan Resepsionis &amp; QRIS</h3>
-            <p>Proses pendaftaran dibantu langsung di meja resepsionis marmer dengan opsi pembayaran nontunai QRIS yang cepat dan praktis.</p>
+          <article class="catalog-card" data-catalog-category="layanan">
+            <div class="catalog-body">
+              <p class="catalog-kicker">Layanan Khusus</p>
+              <h3>Program Shape &amp; Hair</h3>
+              <p>Kategori perawatan bentuk dan rambut sebagaimana tampak pada media display layanan di meja resepsionis klinik.</p>
+            </div>
+            <div class="catalog-foot">
+              <span class="catalog-price-note">Tarif: Tanya biaya via WA</span>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20tanya%20informasi%20dan%20booking%20layanan%20Shape%20%26%20Hair." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-catalog">Booking via WA</a>
+            </div>
+          </article>
+
+          <article class="catalog-card" data-catalog-category="produk">
+            <div class="catalog-body">
+              <p class="catalog-kicker">Konsultasi Klinik</p>
+              <h3>Konsultasi Kondisi Kulit</h3>
+              <p>Sesi tanya jawab awal kondisi kulit bersama tim klinik agar rencana tindakan dan perawatan harian lebih terarah.</p>
+            </div>
+            <div class="catalog-foot">
+              <span class="catalog-price-note">Jadwal: Konfirmasi via WA</span>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20booking%20jadwal%20Konsultasi%20Kondisi%20Kulit." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-catalog">Booking via WA</a>
+            </div>
+          </article>
+
+          <article class="catalog-card" data-catalog-category="produk">
+            <div class="catalog-body">
+              <p class="catalog-kicker">Produk Etalase</p>
+              <h3>Rangkaian Produk Skincare</h3>
+              <p>Pilihan produk perawatan harian yang dipajang pada etalase kaca area lobby untuk mendukung hasil perawatan di rumah.</p>
+            </div>
+            <div class="catalog-foot">
+              <span class="catalog-price-note">Stok &amp; harga: Tanya via WA</span>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20tanya%20daftar%20produk%20skincare%20yang%20tersedia%20beserta%20harganya." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-catalog">Tanya Produk WA</a>
+            </div>
           </article>
         </div>
+
+        <p class="source-disclaimer">
+          Catatan katalog: Kategori layanan dan produk di atas disusun berdasarkan materi visual yang terlihat pada profil Google Maps klinik (ruang tindakan facial, banner Cellbooster Glow, display Shape &amp; Hair, serta etalase produk). Rincian nama paket, deskripsi medis, dan daftar harga resmi akan dilengkapi sesuai data pemilik.
+        </p>
       </div>
     </section>
 
     <!-- Alur Kunjungan & Reservasi (Grid 2x2) -->
-    <section class="section-surface">
+    <section class="section-surface" id="layanan">
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">Alur Kunjungan</p>
@@ -1312,14 +1445,14 @@
         <div class="grid-2x2">
           <article class="card card-tint">
             <span class="card-index">Langkah 01</span>
-            <h3>Tentukan Tujuan Konsultasi</h3>
-            <p>Catat keluhan kulit atau jenis perawatan yang ingin ditanyakan, lalu pilih rencana hari kunjungan Anda.</p>
+            <h3>Pilih Layanan di Katalog</h3>
+            <p>Tentukan kebutuhan perawatan wajah, booster, konsultasi, atau pertanyaan produk skincare yang ingin Anda tanyakan.</p>
           </article>
 
           <article class="card card-tint">
             <span class="card-index">Langkah 02</span>
-            <h3>Konfirmasi Jadwal &amp; Ketersediaan</h3>
-            <p>Hubungi nomor klinik 0823-3556-6770 atau susun pesan reservasi melalui formulir di bawah untuk memastikan jam buka dan antrean.</p>
+            <h3>Booking Langsung via WhatsApp</h3>
+            <p>Tekan tombol Booking via WA atau kirim melalui formulir di bawah ke nomor 0823-3556-6770 untuk konfirmasi jadwal.</p>
           </article>
 
           <article class="card card-tint">
@@ -1541,15 +1674,16 @@
             </div>
 
             <div class="map-actions">
-              <a href="https://www.google.com/maps/search/?api=1&query=Ana+Glow+Clinic+Jogja+Jl.+Cenderawasih+No.32B+Demangan+Sleman" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Petunjuk Arah Google Maps</a>
-              <a href="tel:+6282335566770" class="btn btn-outline">Telepon 0823-3556-6770</a>
+              <a href="https://wa.me/6282335566770?text=Halo%20Ana%20Glow%20Clinic%20Jogja%2C%20saya%20ingin%20menghubungi%20admin%20untuk%20booking%20atau%20tanya%20informasi%20layanan." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Hubungi via WhatsApp</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ana+Glow+Clinic+Jogja+Jl.+Cenderawasih+No.32B+Demangan+Sleman" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Petunjuk Arah Maps</a>
+              <a href="tel:+6282335566770" class="btn btn-outline">Telepon</a>
             </div>
           </div>
 
           <div class="contact-box" id="formulir-reservasi">
             <div>
-              <h3 style="font-size: 1.28rem; margin-bottom: 6px;">Formulir Tanya Jadwal &amp; Konsultasi</h3>
-              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 18px;">Simulasi front-end: isi data Anda untuk memvalidasi format dan menyusun pesan reservasi siap kirim ke klinik.</p>
+              <h3 style="font-size: 1.28rem; margin-bottom: 6px;">Formulir Booking &amp; Konsultasi WhatsApp</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 18px;">Isi data di bawah untuk menyusun pesan booking lengkap lalu kirim langsung ke WhatsApp klinik (0823-3556-6770).</p>
 
               <form id="bookingForm" class="form-grid" novalidate>
                 <div class="field">
@@ -1565,13 +1699,15 @@
                 </div>
 
                 <div class="field">
-                  <label for="topikLayanan">Kebutuhan Informasi / Kunjungan</label>
+                  <label for="topikLayanan">Layanan / Produk yang Diminati</label>
                   <select id="topikLayanan" name="topik" required>
-                    <option value="">Pilih topik konsultasi</option>
-                    <option value="Konsultasi kondisi kulit &amp; rekomendasi treatment">Konsultasi kondisi kulit &amp; rekomendasi treatment</option>
-                    <option value="Tanya daftar harga &amp; jadwal perawatan wajah">Tanya daftar harga &amp; jadwal perawatan wajah</option>
-                    <option value="Konfirmasi jam buka &amp; antrean kunjungan">Konfirmasi jam buka &amp; antrean kunjungan</option>
-                    <option value="Informasi layanan lainnya di klinik">Informasi layanan lainnya di klinik</option>
+                    <option value="">Pilih layanan atau produk</option>
+                    <option value="Perawatan Wajah &amp; Facial">Perawatan Wajah &amp; Facial</option>
+                    <option value="Program Cellbooster Glow">Program Cellbooster Glow</option>
+                    <option value="Perawatan Mesin Estetika">Perawatan Mesin Estetika</option>
+                    <option value="Program Shape &amp; Hair">Program Shape &amp; Hair</option>
+                    <option value="Konsultasi Kondisi Kulit">Konsultasi Kondisi Kulit</option>
+                    <option value="Tanya Produk Skincare Etalase">Tanya Produk Skincare Etalase</option>
                   </select>
                   <span class="field-error" id="errTopik"></span>
                 </div>
@@ -1627,7 +1763,7 @@
         </div>
         <nav class="footer-links" aria-label="Navigasi footer">
           <a href="#tentang">Ringkasan</a>
-          <a href="#layanan">Layanan</a>
+          <a href="#katalog">Katalog</a>
           <a href="#galeri">Galeri</a>
           <a href="#faq">FAQ</a>
           <a href="#lokasi">Lokasi</a>
@@ -1677,8 +1813,31 @@
         });
       }
 
-      // 3. Gallery Category Filter
-      var filterBtns = document.querySelectorAll('.filter-btn');
+      // 3. Catalog & Gallery Category Filters
+      var catalogFilterBtns = document.querySelectorAll('.catalog-filter-btn');
+      var catalogCards = document.querySelectorAll('.catalog-card');
+      catalogFilterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-catalog-filter');
+          catalogFilterBtns.forEach(function (b) {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+
+          catalogCards.forEach(function (card) {
+            var cat = card.getAttribute('data-catalog-category');
+            if (filter === 'semua' || cat === filter) {
+              card.classList.remove('is-hidden');
+            } else {
+              card.classList.add('is-hidden');
+            }
+          });
+        });
+      });
+
+      var filterBtns = document.querySelectorAll('.filter-btn:not(.catalog-filter-btn)');
       var galleryCards = document.querySelectorAll('.gallery-card');
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
