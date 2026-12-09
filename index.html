@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ana Glow Clinic Jogja — Klinik Perawatan Kulit di Demangan, Sleman</title>
+  <meta name="description" content="Ana Glow Clinic Jogja (Personal Touch Aesthetic) di Jl. Cenderawasih No.32B, Demangan, Sleman. Klinik perawatan kulit dengan ruang tunggu ramah keluarga, pembayaran QRIS, dan rating 5,0 di Google Maps." />
+  <meta property="og:title" content="Ana Glow Clinic Jogja — Klinik Perawatan Kulit Demangan, Sleman" />
+  <meta property="og:description" content="Klinik perawatan kulit dengan suasana nyaman dan ramah keluarga di Jl. Cenderawasih No.32B, Demangan, Yogyakarta. Cek lokasi, galeri ruang, dan reservasi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="src/assets/images/hero-klinik-ana-glow.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238E1F52'/%3E%3Cpath d='M32 14L19 48h6.2l2.8-7.8h8L38.8 48H45L32 14zm-2.3 21.2L32 28.4l2.3 6.8h-4.6z' fill='%23F6E7D7'/%3E%3Ccircle cx='32' cy='11' r='2.5' fill='%23D4A853'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-canvas: #FAF7F8;
+      --bg-surface: #FFFFFF;
+      --bg-tint: #F4ECF0;
+      --bg-dark: #24121A;
+      --text-primary: #22141B;
+      --text-secondary: #5C4652;
+      --text-muted: #78626E;
+      --accent: #8E1F52;
+      --accent-hover: #731641;
+      --accent-soft: #F9EBF1;
+      --gold: #A4792B;
+      --border: #E8DCE2;
+      --border-strong: #D7C4CE;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-card: 0 2px 14px rgba(36, 18, 26, 0.05);
+      --container-max: 1120px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--bg-canvas);
+      text-align: left;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+      text-align: left;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 24px;
+      }
+    }
+
+    /* Header (3-Zone Contract) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 248, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 62px;
+    }
+
+    .brand-mark {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark span {
+      color: var(--accent);
+    }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-desktop a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding-block: 6px;
+      border-bottom: 2px solid transparent;
+      transition: color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .nav-desktop a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid transparent;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-header {
+      min-height: 40px;
+      padding: 8px 16px;
+      font-size: 0.875rem;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+    }
+
+    @media (min-width: 768px) {
+      .nav-desktop {
+        display: flex;
+      }
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--bg-surface);
+      padding: 12px 16px 18px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer nav {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 10px;
+      font-weight: 500;
+      color: var(--text-primary);
+      border-radius: 8px;
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--bg-tint);
+      color: var(--accent);
+    }
+
+    /* Hero Section with Contextual Background */
+    .hero {
+      position: relative;
+      min-height: 460px;
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-dark);
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        min-height: 540px;
+      }
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 55%;
+      z-index: 0;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        98deg,
+        rgba(30, 13, 21, 0.92) 0%,
+        rgba(30, 13, 21, 0.80) 52%,
+        rgba(30, 13, 21, 0.45) 100%
+      );
+    }
+
+    @media (max-width: 767px) {
+      .hero-scrim {
+        background: linear-gradient(
+          180deg,
+          rgba(30, 13, 21, 0.84) 0%,
+          rgba(30, 13, 21, 0.88) 100%
+        );
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-block: 52px;
+      max-width: 640px;
+      color: #FFFFFF;
+    }
+
+    .hero-meta {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #F3D5E2;
+      letter-spacing: 0.01em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.4vw, 3.35rem);
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: rgba(255, 247, 250, 0.9);
+      max-width: 56ch;
+      margin-bottom: 26px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-hero-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+    }
+
+    .btn-hero-secondary:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: #FFFFFF;
+    }
+
+    .hero-note {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: rgba(255, 240, 246, 0.78);
+    }
+
+    /* Section Rhythm */
+    section {
+      padding-block: 48px;
+    }
+
+    @media (min-width: 768px) {
+      section {
+        padding-block: 68px;
+      }
+    }
+
+    .section-surface {
+      background: var(--bg-surface);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    /* Mandatory 2x2 Grid (Mobile & Desktop) */
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2x2 {
+        gap: 20px;
+      }
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    @media (min-width: 768px) {
+      .card {
+        padding: 24px;
+        gap: 10px;
+      }
+    }
+
+    .card-tint {
+      background: var(--bg-tint);
+      box-shadow: none;
+    }
+
+    .card-index {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .card-stat {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .card h3 {
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      font-weight: 600;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    @media (min-width: 768px) {
+      .card p {
+        font-size: 0.94rem;
+      }
+    }
+
+    /* Highlights Marquee Strip (Left to Right with Pause/Play) */
+    .proof-band {
+      background: var(--bg-surface);
+      border-block: 1px solid var(--border);
+      padding-block: 44px;
+    }
+
+    .proof-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .rating-summary {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .rating-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 1px;
+      font-size: 1.1rem;
+    }
+
+    .control-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .control-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .marquee-viewport {
+      overflow: hidden;
+      width: 100%;
+      position: relative;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 14px;
+      width: max-content;
+      animation: scroll-left-to-right 34s linear infinite;
+    }
+
+    .marquee-track.is-paused {
+      animation-play-state: paused;
+    }
+
+    @keyframes scroll-left-to-right {
+      0% {
+        transform: translateX(-50%);
+      }
+      100% {
+        transform: translateX(0%);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+        flex-wrap: wrap;
+        width: 100%;
+      }
+      .marquee-clone {
+        display: none;
+      }
+    }
+
+    .proof-card {
+      width: 280px;
+      flex-shrink: 0;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      text-align: left;
+    }
+
+    .proof-card-meta {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .proof-card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .proof-card p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Gallery Filter & 2x2 Grid */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.is-active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .gallery-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .gallery-card.is-hidden {
+      display: none;
+    }
+
+    .gallery-thumb-btn {
+      padding: 0;
+      border: 0;
+      background: var(--bg-tint);
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      display: block;
+    }
+
+    .gallery-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 280ms var(--ease-out);
+    }
+
+    .gallery-thumb-btn:hover img {
+      transform: scale(1.03);
+    }
+
+    .gallery-caption {
+      padding: 12px 14px;
+      text-align: left;
+    }
+
+    @media (min-width: 768px) {
+      .gallery-caption {
+        padding: 14px 18px;
+      }
+    }
+
+    .gallery-cat {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .gallery-caption h3 {
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .gallery-caption p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .source-disclaimer {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(20, 10, 15, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-panel {
+      position: relative;
+      max-width: 780px;
+      width: 100%;
+      background: var(--bg-surface);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .lightbox-img-wrap {
+      background: #140A0F;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 70vh;
+    }
+
+    .lightbox-img-wrap img {
+      max-height: 70vh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .lightbox-meta {
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lightbox-meta h3 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .lightbox-meta p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .lightbox-close {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    /* FAQ 2x2 */
+    .faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: left;
+    }
+
+    @media (min-width: 768px) {
+      .faq-item {
+        padding: 20px 22px;
+      }
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.35;
+      min-height: 44px;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.2rem;
+      line-height: 1;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .faq-answer[hidden] {
+      display: none;
+    }
+
+    /* Location & Inquiry Form: 1 Col Mobile, 2 Col Desktop */
+    .split-contact {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 900px) {
+      .split-contact {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+    }
+
+    .contact-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .contact-box {
+        padding: 28px;
+      }
+    }
+
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .info-row {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .info-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .info-value {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .info-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .map-frame-wrap {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-tint);
+      aspect-ratio: 16 / 10;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Form Controls */
+    .form-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+    }
+
+    .field textarea {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #FFFFFF;
+    }
+
+    .field-error {
+      font-size: 0.8rem;
+      color: #B42318;
+      min-height: 1.1em;
+    }
+
+    .form-result {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid #E4BDD0;
+      display: none;
+    }
+
+    .form-result.is-visible {
+      display: block;
+    }
+
+    .form-result h4 {
+      font-size: 0.96rem;
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+
+    .form-result pre {
+      margin: 0 0 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: inherit;
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      background: #FFFFFF;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Footer & Bottom WEBLIKE Demo Notice */
+    .site-footer {
+      background: var(--bg-dark);
+      color: rgba(255, 245, 249, 0.86);
+      padding-block: 36px 28px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .footer-meta {
+      font-size: 0.86rem;
+      color: rgba(255, 245, 249, 0.72);
+      max-width: 44ch;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: rgba(255, 245, 249, 0.7);
+    }
+
+    .footer-bottom a {
+      color: #F6D0E0;
+      text-decoration: underline;
+    }
+
+    .weblike-demo-notice {
+      background: #170A10;
+      color: rgba(255, 240, 246, 0.85);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-block: 16px;
+      font-size: 0.82rem;
+      line-height: 1.55;
+    }
+
+    .weblike-demo-notice a {
+      color: #F7C7DA;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand-mark">Ana Glow <span>Jogja</span></a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="#tentang">Ringkasan</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#lokasi" class="btn btn-primary btn-header">Reservasi</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav aria-label="Navigasi seluler">
+        <a href="#tentang">Ringkasan Klinik</a>
+        <a href="#layanan">Layanan &amp; Alur</a>
+        <a href="#galeri">Galeri Ruang</a>
+        <a href="#faq">Tanya Jawab</a>
+        <a href="#lokasi">Lokasi &amp; Reservasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+      <img
+        src="src/assets/images/hero-klinik-ana-glow.jpg"
+        alt="Suasana ruang tunggu Ana Glow Clinic Jogja dengan sofa nyaman dan area bermain anak"
+        class="hero-bg"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-meta">Klinik Perawatan Kulit &middot; Demangan, Sleman, Yogyakarta</p>
+          <h1>Perawatan Kulit Personal di Ruang Klinik yang Nyaman</h1>
+          <p class="hero-desc">
+            Ana Glow Clinic Jogja hadir di Jl. Cenderawasih No.32B, Demangan dengan layanan konsultasi serta perawatan kulit dalam ruang bersih, ber-AC, ramah anak, dan mendukung pembayaran QRIS.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#formulir-reservasi" class="btn btn-primary">Reservasi &amp; Tanya Jadwal</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ana+Glow+Clinic+Jogja+Jl.+Cenderawasih+No.32B+Demangan+Sleman" target="_blank" rel="noopener noreferrer" class="btn btn-hero-secondary">Buka Rute Maps</a>
+          </div>
+          <p class="hero-note">Terverifikasi di Google Maps: Rating <span class="tabular">5,0</span> (<span class="tabular">144</span> ulasan) &middot; Tutup pukul <span class="tabular">19.00</span> WIB</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan Fakta Klinik (Grid 2x2) -->
+    <section id="tentang">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Ringkasan Klinik</p>
+          <h2>Informasi Inti yang Paling Sering Dicari Pengunjung</h2>
+          <p>Semua rincian lokasi, jam tutup sore hari, kemudahan transaksi, hingga kenyamanan ruang tunggu diringkas dari profil resmi Google Maps Ana Glow Clinic Jogja.</p>
+        </div>
+
+        <div class="grid-2x2">
+          <article class="card">
+            <span class="card-index">Reputasi Google Maps</span>
+            <p class="card-stat tabular">5,0 / 144 Ulasan</p>
+            <p>Tercatat mendapat skor 5,0 dari 144 ulasan pengguna pada profil Google Maps Klinik Perawatan Kulit.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">Lokasi Mudah Dijangkau</span>
+            <p class="card-stat">Demangan, Depok</p>
+            <p>Berada di Jl. Cenderawasih No.32B, area sekitar Jl. Affandi dan dekat Siloam Hospitals Yogyakarta.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">Jam Layanan Sore</span>
+            <p class="card-stat tabular">Tutup 19.00 WIB</p>
+            <p>Melayani hingga pukul 19.00 WIB sehingga praktis dikunjungi sepulang kerja atau kuliah (jam buka pagi dikonfirmasi via kontak).</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">Fasilitas Pengunjung</span>
+            <p class="card-stat">QRIS &amp; Ramah Anak</p>
+            <p>Meja resepsionis mendukung transaksi QRIS serta tersedia sudut bermain anak di ruang tunggu keluarga.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bukti Nyata & Sorotan Profil (Scroll kiri-ke-kanan + Tombol Jeda/Putar) -->
+    <section class="proof-band" aria-label="Sorotan terverifikasi profil klinik">
+      <div class="container">
+        <div class="proof-top">
+          <div class="rating-summary">
+            <div class="rating-line">
+              <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="tabular">5,0 di Google Maps</span>
+            </div>
+            <p class="section-kicker" style="margin-bottom:0; color: var(--text-secondary);">Berdasarkan 144 ulasan tercantum pada profil Google Maps &middot; Sorotan fasilitas nyata dari dokumentasi klinik</p>
+          </div>
+          <button type="button" class="control-btn" id="marqueeToggle" aria-pressed="false">Jeda Gerakan</button>
+        </div>
+
+        <div class="marquee-viewport">
+          <div class="marquee-track" id="marqueeTrack">
+            <article class="proof-card">
+              <p class="proof-card-meta">Profil Google Maps</p>
+              <h3>Skor 5,0 dari 144 Ulasan</h3>
+              <p>Tercatat sebagai Klinik Perawatan Kulit dengan penilaian 5,0 pada daftar pencarian Google Maps area Sleman dan Yogyakarta.</p>
+            </article>
+            <article class="proof-card">
+              <p class="proof-card-meta">Dokumentasi Interior</p>
+              <h3>Area Bermain Anak di Lobby</h3>
+              <p>Ruang tunggu dilengkapi sofa nyaman dan perosotan mini anak sehingga orang tua tetap tenang saat menunggu giliran.</p>
+            </article>
+            <article class="proof-card">
+              <p class="proof-card-meta">Dokumentasi Tindakan</p>
+              <h3>Ruang Perawatan &amp; Perangkat Estetika</h3>
+              <p>Tersedia bed tindakan terpisah dengan lampu facial, troli perlengkapan perawatan, dan mesin estetika klinik.</p>
+            </article>
+            <article class="proof-card">
+              <p class="proof-card-meta">Layanan Resepsionis</p>
+              <h3>Dukungan Pembayaran QRIS</h3>
+              <p>Meja resepsionis menampilkan kode pembayaran QRIS dan staf yang membantu pencatatan kunjungan maupun informasi perawatan.</p>
+            </article>
+
+            <!-- Duplikasi untuk kelancaran marquee kiri-ke-kanan -->
+            <article class="proof-card marquee-clone" aria-hidden="true">
+              <p class="proof-card-meta">Profil Google Maps</p>
+              <h3>Skor 5,0 dari 144 Ulasan</h3>
+              <p>Tercatat sebagai Klinik Perawatan Kulit dengan penilaian 5,0 pada daftar pencarian Google Maps area Sleman dan Yogyakarta.</p>
+            </article>
+            <article class="proof-card marquee-clone" aria-hidden="true">
+              <p class="proof-card-meta">Dokumentasi Interior</p>
+              <h3>Area Bermain Anak di Lobby</h3>
+              <p>Ruang tunggu dilengkapi sofa nyaman dan perosotan mini anak sehingga orang tua tetap tenang saat menunggu giliran.</p>
+            </article>
+            <article class="proof-card marquee-clone" aria-hidden="true">
+              <p class="proof-card-meta">Dokumentasi Tindakan</p>
+              <h3>Ruang Perawatan &amp; Perangkat Estetika</h3>
+              <p>Tersedia bed tindakan terpisah dengan lampu facial, troli perlengkapan perawatan, dan mesin estetika klinik.</p>
+            </article>
+            <article class="proof-card marquee-clone" aria-hidden="true">
+              <p class="proof-card-meta">Layanan Resepsionis</p>
+              <h3>Dukungan Pembayaran QRIS</h3>
+              <p>Meja resepsionis menampilkan kode pembayaran QRIS dan staf yang membantu pencatatan kunjungan maupun informasi perawatan.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Pilar Layanan & Pengalaman Klinik (Grid 2x2) -->
+    <section id="layanan">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Fokus Layanan &amp; Kenyamanan</p>
+          <h2>Pengalaman Perawatan Kulit yang Terstruktur</h2>
+          <p>Berdasarkan informasi visual resmi klinik, Ana Glow Clinic Jogja mengedepankan pendekatan personal sesuai slogan <em>Personal Touch Aesthetic</em>.</p>
+        </div>
+
+        <div class="grid-2x2">
+          <article class="card">
+            <span class="card-index">01</span>
+            <h3>Konsultasi Kebutuhan Kulit</h3>
+            <p>Diskusikan kondisi kulit dan tujuan perawatan bersama tim klinik sebelum tindakan dimulai agar pilihan perawatan tepat sasaran.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">02</span>
+            <h3>Perawatan Wajah &amp; Alat Estetika</h3>
+            <p>Ruang tindakan dilengkapi bed perawatan, lampu facial, dan perangkat estetika untuk mendukung sesi perawatan kulit serta program skin booster.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">03</span>
+            <h3>Area Tunggu Ramah Keluarga</h3>
+            <p>Ruang tunggu ber-AC dengan sofa empuk, TV, dan sudut mainan anak agar kunjungan perawatan terasa santai bagi ibu maupun keluarga.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">04</span>
+            <h3>Layanan Resepsionis &amp; QRIS</h3>
+            <p>Proses pendaftaran dibantu langsung di meja resepsionis marmer dengan opsi pembayaran nontunai QRIS yang cepat dan praktis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alur Kunjungan & Reservasi (Grid 2x2) -->
+    <section class="section-surface">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Alur Kunjungan</p>
+          <h2>Empat Langkah Mudah Sebelum Datang ke Klinik</h2>
+          <p>Supaya tidak menunggu lama, siapkan rencana jadwal kunjungan Anda terlebih dahulu sebelum berangkat ke Demangan.</p>
+        </div>
+
+        <div class="grid-2x2">
+          <article class="card card-tint">
+            <span class="card-index">Langkah 01</span>
+            <h3>Tentukan Tujuan Konsultasi</h3>
+            <p>Catat keluhan kulit atau jenis perawatan yang ingin ditanyakan, lalu pilih rencana hari kunjungan Anda.</p>
+          </article>
+
+          <article class="card card-tint">
+            <span class="card-index">Langkah 02</span>
+            <h3>Konfirmasi Jadwal &amp; Ketersediaan</h3>
+            <p>Hubungi nomor klinik 0823-3556-6770 atau susun pesan reservasi melalui formulir di bawah untuk memastikan jam buka dan antrean.</p>
+          </article>
+
+          <article class="card card-tint">
+            <span class="card-index">Langkah 03</span>
+            <h3>Datang ke Jl. Cenderawasih No.32B</h3>
+            <p>Ikuti rute Google Maps menuju area Demangan, Sleman. Fasad bangunan berwarna pink memudahkan identifikasi dari tepi jalan.</p>
+          </article>
+
+          <article class="card card-tint">
+            <span class="card-index">Langkah 04</span>
+            <h3>Registrasi &amp; Sesi Perawatan</h3>
+            <p>Lapor di meja resepsionis, lakukan sesi perawatan di ruang tindakan, dan selesaikan transaksi secara tunai atau QRIS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Foto Asli (Grid 2x2 + Filter Kategori + Lightbox) -->
+    <section id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Galeri Ruang Klinik</p>
+          <h2>Suasana Asli Ana Glow Clinic Jogja</h2>
+          <p>Pilih kategori di bawah untuk melihat eksterior, area resepsionis, ruang tunggu ramah anak, hingga ruang tindakan perawatan. Klik foto untuk memperbesar.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter kategori galeri">
+          <button type="button" class="filter-btn is-active" data-filter="semua" role="tab" aria-selected="true">Semua Foto (8)</button>
+          <button type="button" class="filter-btn" data-filter="resepsionis" role="tab" aria-selected="false">Fasad &amp; Resepsionis (4)</button>
+          <button type="button" class="filter-btn" data-filter="ruang-tunggu" role="tab" aria-selected="false">Ruang Tunggu (2)</button>
+          <button type="button" class="filter-btn" data-filter="perawatan" role="tab" aria-selected="false">Ruang Perawatan (2)</button>
+        </div>
+
+        <div class="grid-2x2" id="galleryGrid">
+          <article class="gallery-card" data-category="resepsionis">
+            <button type="button" class="gallery-thumb-btn" data-title="Fasad Eksterior Klinik" data-desc="Tampak depan bangunan berwarna pink bertuliskan ANA GLOW Personal Touch Aesthetic di Jl. Cenderawasih No.32B.">
+              <img src="src/assets/gallery/fasad-klinik-ana-glow.jpg" alt="Fasad eksterior berwarna pink Ana Glow Clinic Jogja tampak dari jalan" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Fasad &amp; Resepsionis</p>
+              <h3>Fasad Bangunan Klinik</h3>
+              <p>Penanda bangunan pink mudah dikenali dari jalan.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="resepsionis">
+            <button type="button" class="gallery-thumb-btn" data-title="Area Resepsionis &amp; Konsultasi" data-desc="Meja resepsionis bermotif marmer dilengkapi dua kursi tamu dan etalase pajangan produk.">
+              <img src="src/assets/gallery/lobby-resepsionis-pink.jpg" alt="Meja resepsionis marmer dengan kursi tamu dan lemari pajangan Ana Glow Clinic Jogja" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Fasad &amp; Resepsionis</p>
+              <h3>Lobby &amp; Meja Resepsionis</h3>
+              <p>Area registrasi dan etalase produk perawatan.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="resepsionis">
+            <button type="button" class="gallery-thumb-btn" data-title="Pelayanan Resepsionis &amp; QRIS" data-desc="Staf resepsionis melayani pengunjung di depan latar logo Ana Glow dengan kode QRIS di meja.">
+              <img src="src/assets/gallery/resepsionis-qris.jpg" alt="Staf klinik melayani di meja resepsionis dengan kode pembayaran QRIS" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Fasad &amp; Resepsionis</p>
+              <h3>Pembayaran QRIS di Meja Depan</h3>
+              <p>Tersedia kanal pembayaran nontunai QRIS.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="resepsionis">
+            <button type="button" class="gallery-thumb-btn" data-title="Sudut Meja Tunggu Marmer" data-desc="Meja tunggu marmer berangka emas di depan area resepsionis klinik.">
+              <img src="src/assets/gallery/meja-resepsionis.jpg" alt="Meja bundar marmer di area lobby menghadap meja resepsionis Ana Glow" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Fasad &amp; Resepsionis</p>
+              <h3>Area Duduk Depan Lobby</h3>
+              <p>Ruang transisi bersih sebelum registrasi.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="ruang-tunggu">
+            <button type="button" class="gallery-thumb-btn" data-title="Ruang Tunggu &amp; Area Bermain Anak" data-desc="Ruang tunggu ber-AC dengan sofa magenta, lampu gantung, dan sudut perosotan bermain anak.">
+              <img src="src/assets/gallery/area-tunggu-keluarga.jpg" alt="Ruang tunggu Ana Glow Clinic Jogja dilengkapi sofa dan perosotan anak" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Ruang Tunggu</p>
+              <h3>Ruang Tunggu Ramah Anak</h3>
+              <p>Dilengkapi sudut bermain anak dan AC.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="ruang-tunggu">
+            <button type="button" class="gallery-thumb-btn" data-title="Sofa Tunggu &amp; Dinding Sertifikat" data-desc="Area sofa beludru ungu, TV dinding, banner info layanan, dan bingkai sertifikat.">
+              <img src="src/assets/gallery/ruang-tunggu-sofa.jpg" alt="Sofa beludru ungu di ruang tunggu dengan TV dan bingkai sertifikat di dinding" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Ruang Tunggu</p>
+              <h3>Ruang Tunggu Sofa Nyaman</h3>
+              <p>Tersedia tempat duduk tambahan dan TV dinding.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="perawatan">
+            <button type="button" class="gallery-thumb-btn" data-title="Ruang Perawatan Dua Bed" data-desc="Ruang tindakan berisi dua bed perawatan bernuansa pink, lampu facial, dan troli peralatan.">
+              <img src="src/assets/gallery/ruang-perawatan-bed.jpg" alt="Ruang perawatan kulit dengan dua bed pink, lampu tindakan, dan troli alat" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Ruang Perawatan</p>
+              <h3>Ruang Tindakan Dua Bed</h3>
+              <p>Dilengkapi lampu facial dan troli perlengkapan.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="perawatan">
+            <button type="button" class="gallery-thumb-btn" data-title="Perangkat &amp; Mesin Estetika" data-desc="Unit peralatan estetika klinik bersama perlengkapan facial di dalam ruang perawatan.">
+              <img src="src/assets/gallery/alat-estetika-klinik.jpg" alt="Deretan perangkat mesin estetika kulit dan perlengkapan facial di Ana Glow Clinic Jogja" loading="lazy" />
+            </button>
+            <div class="gallery-caption">
+              <p class="gallery-cat">Ruang Perawatan</p>
+              <h3>Peralatan Estetika Klinik</h3>
+              <p>Perangkat pendukung perawatan kulit di ruang tindakan.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="source-disclaimer">
+          Catatan hak cipta foto demo: Seluruh foto galeri bersumber dari dokumentasi profil Google Maps Ana Glow Clinic Jogja (termasuk kontribusi publik seperti unggahan Mei 2024) sebagai referensi pratinjau. Konfirmasikan izin penggunaan aset foto dengan pemilik bisnis sebelum rilis komersial.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ (Grid 2x2) -->
+    <section id="faq" class="section-surface">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Pertanyaan Umum</p>
+          <h2>Hal yang Biasa Ditanyakan Calon Pengunjung</h2>
+          <p>Jawaban disusun hanya berdasarkan data yang terkonfirmasi; informasi biaya dan jadwal dokter dapat ditanyakan langsung ke kontak klinik.</p>
+        </div>
+
+        <div class="grid-2x2">
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+              <span>Di mana lokasi tepat Ana Glow Clinic Jogja?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-1">
+              Klinik berlokasi di Jl. Cenderawasih No.32B, Demangan, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281 (sekitar area Jl. Affandi dan dekat Siloam Hospitals Yogyakarta).
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Sampai pukul berapa klinik melayani?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-2" hidden>
+              Pada profil Google Maps tercatat buka hingga pukul 19.00 WIB. Untuk memastikan jam buka pagi dan jadwal hari tertentu, silakan hubungi 0823-3556-6770 sebelum berkunjung.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>Apakah nyaman jika datang membawa anak?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-3" hidden>
+              Ya, berdasarkan foto ruang tunggu klinik, tersedia sofa nyaman, AC, dan sudut bermain anak berupa perosotan mini di area lobby.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Bagaimana cara menanyakan daftar harga &amp; treatment?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-4" hidden>
+              Anda dapat mengisi formulir singkat di bagian bawah halaman ini untuk merangkum pertanyaan perawatan, lalu mengirimkannya ke nomor resmi 0823-3556-6770 via WhatsApp atau telepon.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lokasi & Formulir Reservasi (1 Kolom HP, 2 Kolom Desktop) -->
+    <section id="lokasi">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Lokasi &amp; Reservasi</p>
+          <h2>Kunjungi Klinik atau Siapkan Pesan Konsultasi</h2>
+          <p>Gunakan peta rute di kiri untuk menuju Demangan, atau isi formulir di kanan untuk menyiapkan pesan jadwal siap kirim.</p>
+        </div>
+
+        <div class="split-contact">
+          <div class="contact-box">
+            <div class="info-list">
+              <div class="info-row">
+                <p class="info-label">Alamat Lengkap</p>
+                <p class="info-value">Jl. Cenderawasih No.32B, Demangan, Caturtunggal, Kec. Depok, Kabupaten Sleman, DIY 55281</p>
+                <p class="info-sub">Plus Code Google Maps: 69CQ+6F Caturtunggal, Sleman</p>
+              </div>
+              <div class="info-row">
+                <p class="info-label">Kontak Telepon / WhatsApp</p>
+                <p class="info-value tabular">0823-3556-6770</p>
+                <p class="info-sub">Nomor tercantum di Google Maps (konfirmasi status aktif WhatsApp dengan pemilik klinik).</p>
+              </div>
+              <div class="info-row">
+                <p class="info-label">Jam Operasional Terlihat</p>
+                <p class="info-value tabular">Buka &middot; Tutup pukul 19.00 WIB</p>
+                <p class="info-sub">Rincian jam buka pagi dan jadwal hari libur dapat dikonfirmasi via kontak.</p>
+              </div>
+            </div>
+
+            <div class="map-frame-wrap">
+              <iframe
+                title="Peta lokasi Ana Glow Clinic Jogja di Demangan, Sleman"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Ana+Glow+Clinic+Jogja+Jl.+Cenderawasih+No.32B+Demangan+Sleman&output=embed">
+              </iframe>
+            </div>
+
+            <div class="map-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Ana+Glow+Clinic+Jogja+Jl.+Cenderawasih+No.32B+Demangan+Sleman" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Petunjuk Arah Google Maps</a>
+              <a href="tel:+6282335566770" class="btn btn-outline">Telepon 0823-3556-6770</a>
+            </div>
+          </div>
+
+          <div class="contact-box" id="formulir-reservasi">
+            <div>
+              <h3 style="font-size: 1.28rem; margin-bottom: 6px;">Formulir Tanya Jadwal &amp; Konsultasi</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 18px;">Simulasi front-end: isi data Anda untuk memvalidasi format dan menyusun pesan reservasi siap kirim ke klinik.</p>
+
+              <form id="bookingForm" class="form-grid" novalidate>
+                <div class="field">
+                  <label for="namaPengunjung">Nama Lengkap</label>
+                  <input type="text" id="namaPengunjung" name="nama" placeholder="Contoh: Rina Sari" required />
+                  <span class="field-error" id="errNama"></span>
+                </div>
+
+                <div class="field">
+                  <label for="kontakPengunjung">Nomor WhatsApp / HP</label>
+                  <input type="tel" id="kontakPengunjung" name="kontak" placeholder="Contoh: 0812xxxxxxxx" required />
+                  <span class="field-error" id="errKontak"></span>
+                </div>
+
+                <div class="field">
+                  <label for="topikLayanan">Kebutuhan Informasi / Kunjungan</label>
+                  <select id="topikLayanan" name="topik" required>
+                    <option value="">Pilih topik konsultasi</option>
+                    <option value="Konsultasi kondisi kulit &amp; rekomendasi treatment">Konsultasi kondisi kulit &amp; rekomendasi treatment</option>
+                    <option value="Tanya daftar harga &amp; jadwal perawatan wajah">Tanya daftar harga &amp; jadwal perawatan wajah</option>
+                    <option value="Konfirmasi jam buka &amp; antrean kunjungan">Konfirmasi jam buka &amp; antrean kunjungan</option>
+                    <option value="Informasi layanan lainnya di klinik">Informasi layanan lainnya di klinik</option>
+                  </select>
+                  <span class="field-error" id="errTopik"></span>
+                </div>
+
+                <div class="field">
+                  <label for="catatanWaktu">Rencana Hari &amp; Catatan Tambahan</label>
+                  <textarea id="catatanWaktu" name="catatan" placeholder="Misal: Rencana datang hari Sabtu sekitar pukul 15.00 WIB, ingin tanya ketersediaan jadwal."></textarea>
+                  <span class="field-error" id="errCatatan"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Siapkan Pesan Reservasi</button>
+              </form>
+
+              <div class="form-result" id="formResult" role="status" aria-live="polite">
+                <h4>Ringkasan Pesan Siap Kirim</h4>
+                <pre id="pesanPreview"></pre>
+                <div class="result-actions">
+                  <a id="waDirectLink" href="https://wa.me/6282335566770" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Kirim via WhatsApp</a>
+                  <button type="button" id="copyPesanBtn" class="btn btn-outline">Salin Teks Pesan</button>
+                </div>
+                <p id="copyFeedback" style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 8px;"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Dialog -->
+  <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-panel">
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-meta">
+        <div>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup tampilan foto">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Ana Glow Clinic Jogja</p>
+          <p class="footer-meta">Personal Touch Aesthetic &middot; Jl. Cenderawasih No.32B, Demangan, Caturtunggal, Depok, Sleman, Yogyakarta 55281 &middot; Telp: 0823-3556-6770</p>
+        </div>
+        <nav class="footer-links" aria-label="Navigasi footer">
+          <a href="#tentang">Ringkasan</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#faq">FAQ</a>
+          <a href="#lokasi">Lokasi</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Data profil merujuk tampilan Google Maps Ana Glow Clinic Jogja.</span>
+        <span>Website Demo by <a href="https://weblike.my.id" target="_blank" rel="noopener noreferrer">WEBLIKE</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Pemberitahuan Demo WEBLIKE di Paling Bawah -->
+  <div class="weblike-demo-notice">
+    <div class="container">
+      WEBSITE DEMO — Ini merupakan contoh konsep website yang dibuat oleh WEBLIKE. Konten, desain, dan fitur dapat disesuaikan dengan kebutuhan pemilik bisnis. Kunjungi <a href="https://weblike.my.id" target="_blank" rel="noopener noreferrer">https://weblike.my.id</a>.
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Mobile Navigation Drawer
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = mobileDrawer.classList.toggle('is-open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+        var drawerLinks = mobileDrawer.querySelectorAll('a');
+        drawerLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Marquee Pause / Play Control
+      var marqueeToggle = document.getElementById('marqueeToggle');
+      var marqueeTrack = document.getElementById('marqueeTrack');
+      if (marqueeToggle && marqueeTrack) {
+        marqueeToggle.addEventListener('click', function () {
+          var paused = marqueeTrack.classList.toggle('is-paused');
+          marqueeToggle.setAttribute('aria-pressed', String(paused));
+          marqueeToggle.textContent = paused ? 'Putar Gerakan' : 'Jeda Gerakan';
+        });
+      }
+
+      // 3. Gallery Category Filter
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var galleryCards = document.querySelectorAll('.gallery-card');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+
+          galleryCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'semua' || cat === filter) {
+              card.classList.remove('is-hidden');
+            } else {
+              card.classList.add('is-hidden');
+            }
+          });
+        });
+      });
+
+      // 4. Gallery Lightbox (Reads active img src directly)
+      var lightbox = document.getElementById('galleryLightbox');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lightboxTitle = document.getElementById('lightboxTitle');
+      var lightboxDesc = document.getElementById('lightboxDesc');
+      var lightboxClose = document.getElementById('lightboxClose');
+      var thumbBtns = document.querySelectorAll('.gallery-thumb-btn');
+      var lastFocused = null;
+
+      function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.classList.remove('is-open');
+        document.body.style.overflow = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') {
+          lastFocused.focus();
+        }
+      }
+
+      thumbBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var img = btn.querySelector('img');
+          if (!img || !lightbox || !lightboxImg) return;
+          lastFocused = btn;
+          lightboxImg.src = img.getAttribute('src') || img.src;
+          lightboxImg.alt = img.getAttribute('alt') || '';
+          lightboxTitle.textContent = btn.getAttribute('data-title') || '';
+          lightboxDesc.textContent = btn.getAttribute('data-desc') || '';
+          lightbox.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+          if (lightboxClose) lightboxClose.focus();
+        });
+      });
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+      }
+      if (lightbox) {
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) {
+            closeLightbox();
+          }
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox && lightbox.classList.contains('is-open')) {
+          closeLightbox();
+        }
+      });
+
+      // 5. FAQ Accordion
+      var faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var targetId = trigger.getAttribute('aria-controls');
+          var panel = targetId ? document.getElementById(targetId) : null;
+          if (!panel) return;
+          var expanded = trigger.getAttribute('aria-expanded') === 'true';
+          trigger.setAttribute('aria-expanded', String(!expanded));
+          panel.hidden = expanded;
+        });
+      });
+
+      // 6. Front-End Form Validation & WhatsApp Message Builder
+      var bookingForm = document.getElementById('bookingForm');
+      var formResult = document.getElementById('formResult');
+      var pesanPreview = document.getElementById('pesanPreview');
+      var waDirectLink = document.getElementById('waDirectLink');
+      var copyPesanBtn = document.getElementById('copyPesanBtn');
+      var copyFeedback = document.getElementById('copyFeedback');
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var namaEl = document.getElementById('namaPengunjung');
+          var kontakEl = document.getElementById('kontakPengunjung');
+          var topikEl = document.getElementById('topikLayanan');
+          var catatanEl = document.getElementById('catatanWaktu');
+
+          var errNama = document.getElementById('errNama');
+          var errKontak = document.getElementById('errKontak');
+          var errTopik = document.getElementById('errTopik');
+          var errCatatan = document.getElementById('errCatatan');
+
+          var nama = namaEl.value.trim();
+          var kontak = kontakEl.value.trim();
+          var topik = topikEl.value.trim();
+          var catatan = catatanEl.value.trim();
+
+          errNama.textContent = '';
+          errKontak.textContent = '';
+          errTopik.textContent = '';
+          errCatatan.textContent = '';
+          if (copyFeedback) copyFeedback.textContent = '';
+
+          var valid = true;
+          if (nama.length < 2) {
+            errNama.textContent = 'Mohon isi nama lengkap minimal 2 karakter.';
+            valid = false;
+          }
+
+          var digits = kontak.replace(/[^0-9]/g, '');
+          if (digits.length < 9 || digits.length > 15) {
+            errKontak.textContent = 'Masukkan nomor HP/WhatsApp yang valid (9–15 digit angka).';
+            valid = false;
+          }
+
+          if (!topik) {
+            errTopik.textContent = 'Pilih salah satu topik konsultasi atau kunjungan.';
+            valid = false;
+          }
+
+          if (!valid) return;
+
+          var messageLines = [
+            'Halo Ana Glow Clinic Jogja,',
+            'Saya ' + nama + ' (' + kontak + ').',
+            'Kebutuhan: ' + topik + '.',
+            catatan ? 'Catatan jadwal: ' + catatan : 'Mohon informasi jadwal dan antrean yang tersedia. Terima kasih.'
+          ];
+          var fullMessage = messageLines.join('\n');
+
+          pesanPreview.textContent = fullMessage;
+          waDirectLink.href = 'https://wa.me/6282335566770?text=' + encodeURIComponent(fullMessage);
+          formResult.classList.add('is-visible');
+        });
+      }
+
+      if (copyPesanBtn && pesanPreview) {
+        copyPesanBtn.addEventListener('click', function () {
+          var text = pesanPreview.textContent || '';
+          if (!text) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Teks pesan berhasil disalin ke clipboard.';
+            }).catch(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Silakan salin teks secara manual dari kotak di atas.';
+            });
+          } else {
+            if (copyFeedback) copyFeedback.textContent = 'Silakan salin teks secara manual dari kotak di atas.';
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

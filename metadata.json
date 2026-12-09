@@ -1,0 +1,6 @@
+{
+  "name": "Ana Glow Clinic Jogja — Website Demo by WEBLIKE",
+  "description": "Konsep website mobile-first untuk Ana Glow Clinic Jogja (Klinik Perawatan Kulit di Demangan, Sleman, Yogyakarta) dibuat oleh WEBLIKE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
